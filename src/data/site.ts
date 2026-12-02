@@ -2,7 +2,7 @@ export const site = {
   name: "Solomon Oshinde",
   role: "Software developer",
   location: "Lagos, Nigeria",
-  email: "soloakorede15@gmail.com",
+  email: "solomonoshinde@gmail.com",
   intro:
     "Building modern web applications, intelligent digital products, and AI-powered experiences using React, Next.js, JavaScript, PHP, and emerging AI technologies.",
   socials: [
