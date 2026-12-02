@@ -124,8 +124,8 @@ export const milestones: Milestone[] = [
   {
     category: "Key projects",
     subtitle: "Case studies",
-    description: "An AI STEM platform, a headless WordPress library, a church service system and a fundraising integration.",
-    value: "4",
+    description: "An AI STEM platform, a headless WordPress library, a church service system, a fundraising integration and an AI consular check.",
+    value: "5",
   },
   {
     category: "Education",
@@ -151,6 +151,16 @@ export const caseStudies: CaseStudy[] = [
       "Built from scratch: an AI-powered STEM testing platform with automated grading, guided explanations and student performance tracking.",
     ],
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "NestJS", "MongoDB", "OpenAI API", "Google Auth"],
+  },
+  {
+    title: "Consular+ AI Consular Check",
+    org: "CartandGo Travels",
+    bullets: [
+      "A document and travel-prep suite for visa applicants, with a document readiness score, an AI document rewriter, an ATS CV builder and a cover letter generator.",
+      "Also includes an appointment scheduler, an itinerary planner and an interview simulator, with paid session access processed through Flutterwave.",
+    ],
+    stack: ["AI tools", "Readiness scoring", "Interview simulator", "Flutterwave"],
+    href: "https://cartandgotravels.com/ai-consular-check",
   },
   {
     title: "Headless Resource Library & LMS Plugin",
